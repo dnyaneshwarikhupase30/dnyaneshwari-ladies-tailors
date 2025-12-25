@@ -1,0 +1,126 @@
+/* ===== ABOUT SECTION ===== */
+.about {
+  padding: 40px 16px;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(270deg, #fff0f6, #ffd6e8, #ffe9f2, #f8dbe6);
+  background-size: 600% 600%;
+  animation: gradientMove 12s ease infinite;
+  border-radius: 0 0 32px 32px;
+}
+
+.about h2 {
+  font-size: 24px;
+  color: #7a1f3d;
+  text-align: center;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #7a1f3d;
+  text-align: center;
+  margin-bottom: 24px;
+  opacity: 0.85;
+  font-weight: 500;
+}
+
+/* ===== ABOUT CARD ===== */
+.about-card {
+  background: rgba(255, 245, 249, 0.88);
+  backdrop-filter: blur(8px);
+  border-radius: 20px;
+  padding: 24px;
+  border: 1px solid rgba(122, 31, 61, 0.2);
+  transition: all 0.5s ease;
+  opacity: 0.95;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.about-card p {
+  font-size: 14px;
+  color: #5b3a44;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+/* HOVER + SCROLL GLOW */
+.about-card:hover,
+.about-card.active {
+  transform: translateY(-6px);
+  box-shadow:
+    0 0 0 1px rgba(122, 31, 61, 0.35),
+    0 12px 28px rgba(122, 31, 61, 0.25),
+    0 0 24px rgba(255, 170, 200, 0.6);
+}
+
+/* ===== OWNER INFO ===== */
+.owner-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 28px;
+  gap: 14px;
+  text-align: center;
+}
+
+.owner-info img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 2px solid #7a1f3d;
+  object-fit: cover;
+  box-shadow: 0 0 12px rgba(122, 31, 61, 0.3);
+}
+
+.owner-text h4 {
+  font-size: 16px;
+  color: #7a1f3d;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.owner-text p {
+  font-size: 13px;
+  color: #5b3a44;
+  line-height: 1.5;
+  font-weight: 400;
+  text-align: center;
+}
+
+/* ===== GRADIENT ANIMATION ===== */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (min-width: 768px) {
+  .about-card {
+    padding: 28px;
+  }
+
+  .owner-info {
+    flex-direction: row;
+    align-items: flex-start;
+    text-align: left;
+    gap: 20px;
+  }
+
+  .owner-info img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .owner-text h4 {
+    font-size: 18px;
+  }
+
+  .owner-text p {
+    font-size: 14px;
+  }
+}

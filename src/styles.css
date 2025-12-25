@@ -1,1 +1,63 @@
-/* You can add global styles to this file, and also import other style files */
+/* ===== Global Theme ===== */
+:root {
+  --primary: #8b3d57;     /* elegant maroon */
+  --secondary: #f6e9ee;   /* soft pink */
+  --text-dark: #222;
+  --text-light: #666;
+  --white: #fff;
+}
+
+/* ===== Base Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--secondary);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+/* Headings */
+h1, h2, h3 {
+  font-weight: 600;
+  color: var(--primary);
+}
+
+/* Paragraph */
+p {
+  color: var(--text-light);
+  font-size: 14px;
+}
+
+/* Section spacing */
+section, .page {
+  padding: 20px;
+}
+/* ===== Animations ===== */
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 0.8s ease forwards;
+}
+
+.slide-up {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: slideUp 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
